@@ -110,6 +110,13 @@ without the bus.
 | Sony | Pulse 3D (`054C:0D5E`), Gold / Platinum wireless (`12BA:0035` / `0050`) | listen-only input reports |
 | Glorious | Model I 2 Wireless (`093A:821D`) | listen-only receiver frames |
 
+**122 device families** are registered - the Linux-portable subset of the
+upstream project, including Logitech, Razer, SteelSeries, Corsair, HyperX,
+Sony, Keychron, Glorious, Rapoo, Zowie, ROG, MCHOSE and many more.  See
+`src/plugins/registry.cpp` for the full ordered list.  The remaining upstream
+drivers need Linux equivalents for Windows-only backends (Bluetooth / BLE,
+audio endpoints, device registry) and are welcome as contributions.
+
 More brands welcome - one file each.
 
 ## License
