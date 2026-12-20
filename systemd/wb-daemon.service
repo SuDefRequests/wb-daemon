@@ -1,0 +1,11 @@
+[Unit]
+Description=Wireless device battery daemon
+Documentation=https://github.com/SuDefRequests/wb-daemon
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/wb-daemon
+Restart=on-failure
+
+[Install]
+WantedBy=default.target
