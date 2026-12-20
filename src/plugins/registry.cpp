@@ -37,6 +37,7 @@ const Plugin kPlugins[] = {
     { "endgame", PollEndgame },
     { "endgame_we", PollEndgameWe },
     { "vaxee", PollVaxee },
+    { "autodetect", PollAutoDetect },
     { "wlmouse", PollWlmouse },
     { "finalmouse", PollFinalmouse },
     { "scyrox", PollScyrox },
