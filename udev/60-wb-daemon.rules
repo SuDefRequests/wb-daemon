@@ -1,0 +1,5 @@
+# Give the active desktop user access to HID devices (logind uaccess tag).
+# Install: sudo cp udev/60-wb-daemon.rules /etc/udev/rules.d/
+#          sudo udevadm control --reload-rules && sudo udevadm trigger
+# Then unplug/replug the receiver (or log out and back in).
+SUBSYSTEM=="hidraw", TAG+="uaccess"
