@@ -1,0 +1,4 @@
+build/
+wb
+wb-daemon
+*.o
